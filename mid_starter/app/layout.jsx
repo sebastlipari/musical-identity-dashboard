@@ -1,0 +1,11 @@
+export const metadata = { title: "Musical Identity Dashboard", description: "Spotify-based personal music analytics" };
+
+import "./globals.css";
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="es">
+      <body>{children}</body>
+    </html>
+  );
+}
